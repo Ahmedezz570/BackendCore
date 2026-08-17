@@ -21,3 +21,24 @@
 
 # Notes 
 ## If something is a type, you must write type before it when importing it, such as Request and Response .
+
+## import {z} from "zod" ; // Named Import
+## import z from "zod"  // Default Import 
+
+
+
+
+user-validaton.ts
+       ↓
+     Rules
+       ↓
+users.ts
+       ↓
+    Mock Data
+       ↓
+safeParse(Users)
+       ↓
+   ┌──────────────┐
+   │              │
+   ↓              ↓
+true          false
