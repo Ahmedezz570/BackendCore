@@ -1,7 +1,13 @@
-const username: string = "Ahmed ezz eldin khalil mohamed khalil";
-const mobilenumber: number = 1124936465;
+import express, { type Request, type Response } from "express";
+import userRourts from "./routes/user-routes.js";
+const app = express();
 
-console.log(`Welcome ya ${username}, your number is ${mobilenumber}`);
+const port = 3000;
+
+app.use(express.json());
+app.use("/api",userRourts);
 
 
-// Building a backend from the ground up - from Node.js and database to scalable APIs and AI integration
+app.listen(port , ()=>{
+     console.log(`Server is Running With Port http://localhost:${port}`)               
+});
